@@ -1,0 +1,12 @@
+.hr {
+    margin: 0;
+    color: #858585;
+    background-color: var(--branco);
+}
+
+.rodape {
+    background-color: #F9F9F9);
+    padding: 1em;
+    font-size: 16px;
+    color: #000000;
+}
