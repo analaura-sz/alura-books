@@ -15,6 +15,7 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    list-style-type: none;
 }
 
 .topicos__link {
@@ -28,4 +29,5 @@
 
 .topicos__item {
     margin: 2em 0.5em;
+
 }
